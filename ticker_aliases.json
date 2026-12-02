@@ -5,7 +5,6 @@
     "US": {
       "FB":    {"canonical": "META",  "effective_date": "2022-06-09", "note": "Facebook → Meta Platforms rebrand"},
       "TWTR":  {"canonical": "X",     "effective_date": "2023-07-24", "note": "Twitter → X Corp (private, delisted from NYSE 2022-10-28 — included for legacy data)"},
-      "FISV":  {"canonical": "FI",    "effective_date": "2024-07-10", "note": "Fiserv ticker change"},
       "VMW":   {"canonical": "AVGO",  "effective_date": "2023-11-22", "note": "VMware acquired by Broadcom"},
       "ATVI":  {"canonical": "MSFT",  "effective_date": "2023-10-13", "note": "Activision Blizzard acquired by Microsoft"},
       "CERN":  {"canonical": "ORCL",  "effective_date": "2022-06-08", "note": "Cerner acquired by Oracle"},
